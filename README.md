@@ -30,10 +30,10 @@ flowchart LR
 ```
 
 <p align="center">
-  <img src="assets/01_single_server_queue_simulation_c012.png" width="45%" alt="Histogram of customer waiting time in queue">
-  <img src="assets/04_markov_chain_lyrics_generator_c019.png" width="45%" alt="Most common words in the lyrics corpus">
+  <img src="assets/lyrics-text-metrics.png" width="50%" alt="Text metrics of the lyrics corpus">
+  <img src="assets/lyrics-most-common-words.png" width="45%" alt="Most common words in the lyrics corpus">
 </p>
-<p align="center"><sub>Waiting-time distribution from the queue simulation · most common words in the lyrics corpus</sub></p>
+<p align="center"><sub>Text metrics and most common words in the lyrics corpus (Markov-chain model input)</sub></p>
 
 ## Why it matters
 
