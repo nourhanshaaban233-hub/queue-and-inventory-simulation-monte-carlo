@@ -1,4 +1,4 @@
-# 🎲 Stochastic Simulation Models
+﻿# 🎲 Stochastic Simulation Models
 
 Monte Carlo simulations of classic operations-research problems, and a Markov-chain text generator, built from first principles with NumPy and pandas.
 
@@ -42,8 +42,8 @@ These are the building blocks of **decision support**: before optimising staffin
 ## How to run
 
 ```bash
-git clone https://github.com/nourhanshaaban233-hub/stochastic-simulation-models.git
-cd stochastic-simulation-models
+git clone https://github.com/nourhanshaaban233-hub/queue-and-inventory-simulation-monte-carlo.git
+cd queue-and-inventory-simulation-monte-carlo
 pip install -r requirements.txt
 jupyter lab notebooks/
 ```
