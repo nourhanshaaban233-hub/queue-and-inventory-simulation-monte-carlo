@@ -1,6 +1,6 @@
 ﻿# 🎲 Stochastic Simulation Models
 
-Monte Carlo simulations of classic operations-research problems, and a Markov-chain text generator, built from first principles with NumPy and pandas.
+Three Monte Carlo and Markov-chain projects built from first principles with NumPy and pandas: a **call-centre queue**, an **inventory decision under random demand**, and a **probabilistic text generator**.
 
 ![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy%20%7C%20pandas-Simulation-013243?logo=numpy&logoColor=white)
@@ -8,47 +8,39 @@ Monte Carlo simulations of classic operations-research problems, and a Markov-ch
 
 ---
 
-## Models
+## Projects
 
-| # | Notebook | Problem | Question it answers |
+| Project | Question it answers | Key result | README |
 |---|---|---|---|
-| 1 | `01_single_server_queue_simulation` | **Single-server queue** | How busy is the server, and how long do customers who wait actually wait? |
-| 2 | `02_double_server_queue_simulation` | **Two-server queue** | How do two servers with different service times share arrivals, and what happens to waiting time? |
-| 3 | `03_newsvendor_problem` | **Newsvendor (newspaper) problem** | How many papers should be bought each day to maximise profit under random demand? |
-| 4 | `04_markov_chain_lyrics_generator` | **Markov chain text model** | Can first- and second-order word transitions generate new song lyrics and predict the next word? |
+| ☎️ **[Able–Baker call centre](able-baker-call-centre-queue)** | Two operators share one queue: how busy are they and how long do callers wait? | Able busy **51.7 %** of the hour; callers who waited waited **1.0 min** on average | [Open](able-baker-call-centre-queue/README.md) |
+| 📰 **[Newsvendor inventory](newsvendor-inventory-simulation)** | What does a fixed daily order of 70 papers earn under random demand? | **81.5** profit over 10 days, with 2 loss days and 8.5 lost to stock-outs | [Open](newsvendor-inventory-simulation/README.md) |
+| 🎤 **[Markov lyrics generator](markov-chain-lyrics-generator)** | Can word-pair probabilities write new lines and predict the next word? | Order-2 chain generator + type-ahead next-word predictor | [Open](markov-chain-lyrics-generator/README.md) |
 
-## How the queue simulation works
+## One method, three problems
 
 ```mermaid
 flowchart LR
-    A[Probability tables<br/>inter-arrival & service times] --> B[Cumulative probability<br/>+ random-digit ranges]
-    B --> C[Generate random numbers<br/>per customer]
-    C --> D[Map to inter-arrival<br/>and service times]
-    D --> E[Simulation table:<br/>arrival, start, end,<br/>wait, idle time]
-    E --> F[KPIs: server utilisation,<br/>average wait, P of waiting]
-    F --> G[Histograms &<br/>what-if runs]
+    P[Probability tables<br/>from data or assumptions] --> R[Random draws<br/>digits or RNG]
+    R --> M[Map draws to events<br/>arrival · service · demand ·<br/>next word]
+    M --> S[Step the system<br/>clock · stock · text]
+    S --> K[Measure<br/>utilisation · wait · profit ·<br/>generated text]
+    K --> W[What-if:<br/>change one input, re-run]
 ```
-
-<p align="center">
-  <img src="assets/lyrics-text-metrics.png" width="50%" alt="Text metrics of the lyrics corpus">
-  <img src="assets/lyrics-most-common-words.png" width="45%" alt="Most common words in the lyrics corpus">
-</p>
-<p align="center"><sub>Text metrics and most common words in the lyrics corpus (Markov-chain model input)</sub></p>
 
 ## Why it matters
 
-These are the building blocks of **decision support**: before optimising staffing, stock or schedules, you need a model of how randomness in arrivals, service and demand plays out. The same ideas run through queue sizing for call centres and clinics, inventory decisions and capacity planning.
+These are the building blocks of **decision support**. Before optimising staffing, stock or schedules, you need a model of how randomness in arrivals, service and demand plays out. The same ideas apply to sizing clinic queues and call centres, setting reorder quantities, and capacity planning.
 
-## How to run
+## Run
 
 ```bash
 git clone https://github.com/nourhanshaaban233-hub/queue-and-inventory-simulation-monte-carlo.git
 cd queue-and-inventory-simulation-monte-carlo
 pip install -r requirements.txt
-jupyter lab notebooks/
+jupyter lab
 ```
 
-Notebooks 1–3 need no data. Notebook 4 expects a plain-text lyrics corpus saved as `lyrics.txt`, which is not included.
+The queue and newsvendor notebooks need no data. The lyrics project expects your own `lyrics.txt` corpus (not included).
 
 ---
 
