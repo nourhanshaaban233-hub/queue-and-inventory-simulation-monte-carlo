@@ -2,9 +2,7 @@
 
 **Can a simple probability model learn how a songwriter strings words together?** This project profiles a corpus of 361 song lyrics, builds a second-order Markov chain to generate new lines, and adds a type-ahead next-word predictor.
 
-![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-Markov%20chain-0A7D70)
-![NLTK](https://img.shields.io/badge/NLTK-VADER-2C62A0)
+*Python, NLTK · Markov chain*
 
 ---
 

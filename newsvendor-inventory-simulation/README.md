@@ -2,9 +2,7 @@
 
 **A newsstand buys papers every morning without knowing how many it will sell.** Buy too few and you lose sales; buy too many and you sell the rest as scrap. This Monte Carlo simulation plays out 10 days to measure the daily profit of a fixed order of 70 papers.
 
-![Python](https://img.shields.io/badge/Python-pandas-3776AB?logo=python&logoColor=white)
-![Method](https://img.shields.io/badge/Method-Monte%20Carlo-0A7D70)
-![Topic](https://img.shields.io/badge/Topic-Inventory%20decisions-E07A5F)
+*Python, pandas · Monte Carlo simulation*
 
 ---
 

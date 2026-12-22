@@ -2,9 +2,7 @@
 
 **Two operators with different service-time patterns share one stream of callers. How busy is each one, and how long do callers wait?** This is a hand-built Monte Carlo simulation of the classic Able–Baker problem, written step by step in pandas so every random draw and every clock tick can be traced.
 
-![Python](https://img.shields.io/badge/Python-pandas-3776AB?logo=python&logoColor=white)
-![Method](https://img.shields.io/badge/Method-Monte%20Carlo-0A7D70)
-![Topic](https://img.shields.io/badge/Topic-Queueing%20theory-5A48C2)
+*Python, pandas · Monte Carlo simulation*
 
 ---
 
