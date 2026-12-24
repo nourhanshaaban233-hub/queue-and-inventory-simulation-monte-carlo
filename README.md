@@ -1,9 +1,11 @@
 # 🎲 Simulating Queues, Stock and Text
 
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
-  <img src="assets/overview-light.svg" width="100%" alt="One simulated hour in a call centre with two operators. Timeline of one hour. Able works in eight blocks, 31 minutes in total. Baker works in fifteen blocks, 48 minutes in total. 52% of the hour Able was busy. 1 min wait, for callers who waited.">
+  <img src="assets/overview-light.svg" width="480" alt="One simulated hour in a call centre with two operators. Timeline of one hour. Able works in eight blocks, 31 minutes in total. Baker works in fifteen blocks, 48 minutes in total. 52% of the hour Able was busy. 1 min wait, for callers who waited.">
 </picture>
+</p>
 
 Three small simulations that answer everyday questions by playing out chance step by step: a call centre, a newspaper stand and a text generator.
 
